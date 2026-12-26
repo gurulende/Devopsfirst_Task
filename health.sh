@@ -32,7 +32,7 @@ fi
 
 
 usage=$(df --output=pcent / | tail -1 | tr -dc '0-9')
-if [ "usage" -gt 80 ]; then
+if [ "$usage" -gt 80 ]; then
 	echo "warning disk is ${usage}% full"
 fi
 
