@@ -17,6 +17,7 @@ set -eo pipefail
 
 echo "Date: $(date)"
 echo "Host: $(hostname)"
+echo "user: $(whoami)"
 
 echo " __disk__"
 df -h
