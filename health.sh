@@ -37,5 +37,5 @@ if [ "$usage" -gt 80 ]; then
 fi
 
 
-
+uptime -p
 
