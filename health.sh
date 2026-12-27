@@ -15,7 +15,7 @@
 
 set -eo pipefail
 
-echo "Date: $(date)"
+
 echo "DATE: $(date)"usa
 echo "Host: $(hostname)"
 
