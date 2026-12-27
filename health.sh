@@ -15,7 +15,7 @@
 
 set -eo pipefail
 
-echo "Date: $(date)"usa
+echo "Date: $(date)"
 echo "Host: $(hostname)"
 
 echo " __disk__"
