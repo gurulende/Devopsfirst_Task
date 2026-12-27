@@ -16,15 +16,15 @@
 set -eo pipefail
 
 
-echo "DATE: $(date)"usa
+echo "DATE: $(TZ=Asia/Kolkata date)"
 echo "Host: $(hostname)"
 echo "user: $(whoami)"
 
 echo " __disk__"
-df -h
+df -h /
 
 echo "__memory__"
-free -h
+free -h 
 
 if ss -tuln | grep -q ':8000'; then
 	echo "port is 8000"
